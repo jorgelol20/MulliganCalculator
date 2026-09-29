@@ -127,3 +127,14 @@ button:hover {
       0 0 6px #2836ff,
       0 0 6px #5246ff;
   }
+
+  main{
+    display: flex;
+    flex-direction: column;
+  }
+
+  section{
+    font-size: 10px;
+    text-align: center;
+    background-color: var(--color-fondo);
+  }
